@@ -12,7 +12,7 @@ With smart defaults inspired by Edward Tufte, this package tries to be an opinio
 
 A very simple library, but has some of the basics covered.
 
-### Particular Visualizations
+## Particular Visualizations
 
 ### [justinmimbs/elm-arc-diagram](http://package.elm-lang.org/packages/justinmimbs/elm-arc-diagram/latest)
 
