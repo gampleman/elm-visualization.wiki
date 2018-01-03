@@ -21,3 +21,17 @@ An arc diagram for visualizing acyclic digraphs.
 ### [brenden/elm-tree-diagram](http://package.elm-lang.org/packages/brenden/elm-tree-diagram/latest)
 
 Drawing diagrams of trees.
+
+### [folkertdev/elm-hexbin](http://package.elm-lang.org/packages/folkertdev/elm-hexbin/latest)
+
+A HexBin plot is a scatter plot where the data is distributed over a grid of regular hexagons. This clustering makes it easier to spot the density of your data.
+
+### [folkertdev/elm-treemap](http://package.elm-lang.org/packages/folkertdev/elm-treemap/latest)
+
+Treemaps are a method of visualizing data to communicate the relative size of some value.
+
+## Maps
+
+### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope)
+
+A WIP maps package.
