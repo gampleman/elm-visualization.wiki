@@ -32,6 +32,10 @@ Treemaps are a method of visualizing data to communicate the relative size of so
 
 ## Maps
 
+### [kennib/elm-maps](http://package.elm-lang.org/packages/kennib/elm-maps/4.2.0/)
+
+An elm library for interactive maps.
+
 ### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope)
 
 A WIP maps package.
