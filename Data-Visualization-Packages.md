@@ -39,3 +39,11 @@ An elm library for interactive maps.
 ### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope)
 
 A WIP maps package.
+
+## Utilities
+
+These packages don't actually do data visualization, but can be useful in this domain.
+
+- [dawehner/elm-colorbrewer](http://package.elm-lang.org/packages/dawehner/elm-colorbrewer/latest) - brewer colors suitable for data visualization
+- [folkertdev/one-true-path-experiment](http://package.elm-lang.org/packages/folkertdev/one-true-path-experiment/latest) - SVG path based drawing primitives
+- [elm-community/typed-svg](http://package.elm-lang.org/packages/elm-community/typed-svg/latest) - a much nicer replacement for elm-lang/svg.
