@@ -16,6 +16,8 @@ A very simple library, but has some of the basics covered.
 
 ### [gicentre/elm-vega](https://github.com/gicentre/elm-vega) 🏗 
 
+This is a type safe elm wrapper around the Vega-lite specification language that then is passed into the JS Vega client. 
+
 ## Particular Visualizations
 
 ### [justinmimbs/elm-arc-diagram](http://package.elm-lang.org/packages/justinmimbs/elm-arc-diagram/latest)
