@@ -1,6 +1,6 @@
 Visualizing data can be a daunting task. Currently there exist a number of packages that can help.
 
-[gampleman/elm-visualization](https://github.com/gampleman/elm-visualization) is a great choice, but perhaps someone has implemented something that suits your particular problem better? Here's a list of community packages and resources that can help you pick a data viz package for the job.
+**[gampleman/elm-visualization](https://github.com/gampleman/elm-visualization)** is a great choice, but perhaps someone has implemented something that suits your particular problem better? Here's a list of community packages and resources that can help you pick a data viz package for the job.
 
 **Legend** 🏗 - Not published in package catalog 
 
@@ -52,4 +52,5 @@ These packages don't actually do data visualization, but can be useful in this d
 
 - [dawehner/elm-colorbrewer](http://package.elm-lang.org/packages/dawehner/elm-colorbrewer/latest) - brewer colors suitable for data visualization
 - [folkertdev/one-true-path-experiment](http://package.elm-lang.org/packages/folkertdev/one-true-path-experiment/latest) - SVG path based drawing primitives
-- [elm-community/typed-svg](http://package.elm-lang.org/packages/elm-community/typed-svg/latest) - a much nicer replacement for elm-lang/svg.
+- [elm-community/typed-svg](http://package.elm-lang.org/packages/elm-community/typed-svg/latest) - a much nicer replacement for elm-lang/svg
+- [mgold/elm-geojson](http://package.elm-lang.org/packages/mgold/elm-geojson/latest) - dealing with GeoJSON
