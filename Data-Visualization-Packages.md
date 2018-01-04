@@ -2,6 +2,8 @@ Visualizing data can be a daunting task. Currently there exist a number of packa
 
 [gampleman/elm-visualization](https://github.com/gampleman/elm-visualization) is a great choice, but perhaps someone has implemented something that suits your particular problem better? Here's a list of community packages and resources that can help you pick a data viz package for the job.
 
+**Legend** 🏗 - Not published in package catalog 
+
 ## General Purpose 
 
 ### [terezka/elm-plot](http://package.elm-lang.org/packages/terezka/elm-plot/latest)
@@ -11,6 +13,8 @@ With smart defaults inspired by Edward Tufte, this package tries to be an opinio
 ### [simonh1000/elm-charts](http://package.elm-lang.org/packages/simonh1000/elm-charts/latest)
 
 A very simple library, but has some of the basics covered.
+
+### [gicentre/elm-vega](https://github.com/gicentre/elm-vega) 🏗 
 
 ## Particular Visualizations
 
@@ -36,7 +40,7 @@ Treemaps are a method of visualizing data to communicate the relative size of so
 
 An elm library for interactive maps.
 
-### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope)
+### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope) 🏗 
 
 A WIP maps package.
 
