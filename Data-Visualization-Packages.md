@@ -36,6 +36,10 @@ A HexBin plot is a scatter plot where the data is distributed over a grid of reg
 
 Treemaps are a method of visualizing data to communicate the relative size of some value.
 
+### [jweir/sparkline](http://package.elm-lang.org/packages/jweir/sparkline/latest)
+
+Word-size data graphics - sparklines.
+
 ## Maps
 
 ### [kennib/elm-maps](http://package.elm-lang.org/packages/kennib/elm-maps/4.2.0/)
