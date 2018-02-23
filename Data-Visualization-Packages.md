@@ -40,6 +40,10 @@ Treemaps are a method of visualizing data to communicate the relative size of so
 
 Word-size data graphics - sparklines.
 
+### [sixty-north/elm-price-chart](http://package.elm-lang.org/packages/sixty-north/elm-price-chart/latest)
+
+Candlestick chart.
+
 ## Maps
 
 ### [kennib/elm-maps](http://package.elm-lang.org/packages/kennib/elm-maps/4.2.0/)
