@@ -63,3 +63,4 @@ These packages don't actually do data visualization, but can be useful in this d
 - [elm-community/typed-svg](http://package.elm-lang.org/packages/elm-community/typed-svg/latest) - a much nicer replacement for elm-lang/svg
 - [mgold/elm-geojson](http://package.elm-lang.org/packages/mgold/elm-geojson/latest) - dealing with GeoJSON
 - [kuon/elm-hsluv](http://package.elm-lang.org/packages/kuon/elm-hsluv/1.0.1/HSLuv) - HSLuv perceptually uniform color space implementation
+- [Janiczek/color-hcl](http://package.elm-lang.org/packages/Janiczek/color-hcl/latest) - HCL colorspace (also good for perceptual uniformity)
