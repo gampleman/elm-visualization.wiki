@@ -2,7 +2,9 @@ Visualizing data can be a daunting task. Currently there exist a number of packa
 
 **[gampleman/elm-visualization](https://github.com/gampleman/elm-visualization)** is a great choice, but perhaps someone has implemented something that suits your particular problem better? Here's a list of community packages and resources that can help you pick a data viz package for the job.
 
-**Legend** 🏗 - Not published in package catalog 
+**Legend**  
+🏗 - Not published in package catalog  
+⚓️ - Requires JS through ports
 
 ## General Purpose 
 
@@ -14,7 +16,7 @@ With smart defaults inspired by Edward Tufte, this package tries to be an opinio
 
 A very simple library, but has some of the basics covered.
 
-### [gicentre/elm-vega](http://package.elm-lang.org/packages/gicentre/elm-vega/latest) 
+### [gicentre/elm-vega](http://package.elm-lang.org/packages/gicentre/elm-vega/latest) ⚓️ 
 
 This is a type safe elm wrapper around the Vega-lite specification language that then is passed into the JS Vega client. 
 
