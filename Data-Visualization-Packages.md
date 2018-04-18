@@ -8,6 +8,10 @@ Visualizing data can be a daunting task. Currently there exist a number of packa
 
 ## General Purpose 
 
+### [enetsee/facet-plot-alpha](http://package.elm-lang.org/packages/enetsee/facet-plot-alpha/latest)
+
+A "Grammar of Graphics" based approach to data visualization, where you can compose a small set of primitive visual marks and that data can be encoded as some visual attribute of those marks.
+
 ### [terezka/elm-plot](http://package.elm-lang.org/packages/terezka/elm-plot/latest)
 
 With smart defaults inspired by Edward Tufte, this package tries to be an opinionated guide for common data viz needs.
