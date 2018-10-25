@@ -4,7 +4,8 @@ Visualizing data can be a daunting task. Currently there exist a number of packa
 
 **Legend**  
 🏗 - Not published in package catalog  
-⚓️ - Requires JS through ports
+⚓️ - Requires JS through ports  
+🗃 - Uses JS via a custom element
 
 ## General Purpose 
 
@@ -59,6 +60,10 @@ An elm library for interactive maps.
 ### [klaftertief/slippery-slope](https://github.com/klaftertief/slippery-slope) 🏗 
 
 A WIP maps package.
+
+### [gampleman/elm-mapbox](https://package.elm-lang.org/packages/gampleman/elm-mapbox/latest/) ⚓️ 🗃 
+
+Wrapper around MapboxGL.js for high quality/high performance web maps.
 
 ## Utilities
 
