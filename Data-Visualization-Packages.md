@@ -51,6 +51,10 @@ Word-size data graphics - sparklines.
 
 Candlestick chart.
 
+### [avh4/burndown-charts](https://package.elm-lang.org/packages/avh4/burndown-charts/latest/)
+
+Burdown chart.
+
 ## Maps
 
 ### [kennib/elm-maps](http://package.elm-lang.org/packages/kennib/elm-maps/4.2.0/)
