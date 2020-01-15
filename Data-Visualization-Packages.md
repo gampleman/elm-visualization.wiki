@@ -2,6 +2,8 @@ Visualizing data can be a daunting task. Currently there exist a number of packa
 
 **[gampleman/elm-visualization](https://github.com/gampleman/elm-visualization)** is a great choice, but perhaps someone has implemented something that suits your particular problem better? Here's a list of community packages and resources that can help you pick a data viz package for the job.
 
+**Note:** A possibly more up to date listing can be found on the [Elm Catalog Data Visualization page](https://korban.net/elm/catalog/).
+
 **Legend**  
 🏗 - Not published in package catalog  
 ⚓️ - Requires JS through ports  
